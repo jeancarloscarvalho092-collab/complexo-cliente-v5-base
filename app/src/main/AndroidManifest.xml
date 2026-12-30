@@ -82,7 +82,7 @@
 
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
+                <!-- Cliente Complexo v5: LAUNCHER movido para br.complexo.cliente.BootActivity -->
             </intent-filter>
 
         </activity>
@@ -98,6 +98,6 @@
             android:theme="@style/Theme.SAMP"
             android:windowSoftInputMode="adjustPan" />
 
-    </application>
+            <activity             android:name="br.complexo.cliente.BootActivity"             android:exported="true"             android:label="Complexo RP"             android:screenOrientation="landscape">             <intent-filter>                 <action android:name="android.intent.action.MAIN" />                 <category android:name="android.intent.category.LAUNCHER" />             </intent-filter>         </activity>     </application>
 
 </manifest>
