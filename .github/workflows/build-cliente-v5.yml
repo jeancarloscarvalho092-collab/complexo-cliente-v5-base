@@ -20,6 +20,9 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          ref: master
+          fetch-depth: 1
 
       - name: JDK 17
         uses: actions/setup-java@v4
@@ -46,8 +49,6 @@ jobs:
       - name: Compilar APK debug
         run: |
           chmod +x gradlew
-          # skipGtasaCheck: a base exige libGTASA.so proprietaria (fora do repo)
-          # para empacotar; sem ela o APK compila mas nao e jogavel.
           ./gradlew :app:assembleDebug -PskipGtasaCheck=true --no-daemon --stacktrace
 
       - name: Publicar APK
