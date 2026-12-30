@@ -64,11 +64,11 @@ android {
     }
 
     defaultConfig {
-        applicationId "com.sampmobile.launcher"
+        applicationId "br.complexo.cliente"
         minSdk 24
         targetSdk 35
-        versionCode 10010
-        versionName "1.0.0.109"
+        versionCode 500
+        versionName "5.0.0"
         buildConfigField "boolean", "WEB_LAUNCHER_ENABLED", webLauncherEnabled.toString()
         manifestPlaceholders["webLauncherEnabled"] = webLauncherEnabled.toString()
 
