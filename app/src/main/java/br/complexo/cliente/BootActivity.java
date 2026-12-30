@@ -13,8 +13,8 @@ import android.widget.Toast;
  */
 public class BootActivity extends Activity {
 
-    public static final String SERVER_IP = "SEU_IP_AQUI";
-    public static final int SERVER_PORT = 7777;
+    public static final String SERVER_IP = "45.94.31.109";
+    public static final int SERVER_PORT = 8271;
     public static final String CLIENT_VERSION = "5.0.0";
 
     private static final String PREFS = "complexo_cliente";
