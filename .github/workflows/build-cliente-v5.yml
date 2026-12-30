@@ -40,6 +40,10 @@ jobs:
           cache: npm
           cache-dependency-path: web_launcher/package-lock.json
 
+      - name: npm ci (web_launcher)
+        working-directory: web_launcher
+        run: npm ci
+
       - name: Android SDK do runner
         run: |
           export ANDROID_HOME="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
@@ -55,7 +59,7 @@ jobs:
       - name: Compilar APK debug
         run: |
           chmod +x gradlew
-          ./gradlew :app:assembleDebug -PskipGtasaCheck=true --no-daemon --stacktrace
+          ./gradlew :app:assembleDebug -PskipGtasaCheck=true --no-daemon
 
       - name: Publicar APK
         uses: actions/upload-artifact@v4
